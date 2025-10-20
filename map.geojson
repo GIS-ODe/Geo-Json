@@ -1,0 +1,165 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_jalan": "Jalan Sariasih"
+      },
+      "geometry": {
+        "coordinates": [
+          [
+            107.57561307860561,
+            -6.87488924289687
+          ],
+          [
+            107.5783545084019,
+            -6.8760854445059465
+          ]
+        ],
+        "type": "LineString"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_jalan": "Jalan Sarimanah"
+      },
+      "geometry": {
+        "coordinates": [
+          [
+            107.57835837275775,
+            -6.876090799676859
+          ],
+          [
+            107.57756649682915,
+            -6.8778261456428
+          ]
+        ],
+        "type": "LineString"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_jalan": "Jalan Sariasih 2"
+      },
+      "geometry": {
+        "coordinates": [
+          [
+            107.57740728848722,
+            -6.8757002386639385
+          ],
+          [
+            107.57704365412945,
+            -6.876507416825206
+          ]
+        ],
+        "type": "LineString"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_jalan": "Jalan Sarimanah Raya"
+      },
+      "geometry": {
+        "coordinates": [
+          [
+            107.57737441333944,
+            -6.875693214965054
+          ],
+          [
+            107.5766162587787,
+            -6.877367354233215
+          ]
+        ],
+        "type": "LineString"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_jalan": "Jalan Sarimanah 19"
+      },
+      "geometry": {
+        "coordinates": [
+          [
+            107.57627399904914,
+            -6.875867185857615
+          ],
+          [
+            107.57708203344959,
+            -6.876222267993228
+          ]
+        ],
+        "type": "LineString"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_jalan": "Jalan Sariasih 3"
+      },
+      "geometry": {
+        "coordinates": [
+          [
+            107.5762342596521,
+            -6.875222776861364
+          ],
+          [
+            107.57596933034,
+            -6.875847459065852
+          ]
+        ],
+        "type": "LineString"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_jalan": "Jalan Sarimanah 2"
+      },
+      "geometry": {
+        "coordinates": [
+          [
+            107.57560505060019,
+            -6.874920299164273
+          ],
+          [
+            107.57485000206105,
+            -6.876439262796154
+          ],
+          [
+            107.57490961115656,
+            -6.876636530445225
+          ],
+          [
+            107.57749929517882,
+            -6.877806983470137
+          ]
+        ],
+        "type": "LineString"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama_jalan": "Jalan Sariasih 4"
+      },
+      "geometry": {
+        "coordinates": [
+          [
+            107.57649259206607,
+            -6.875328640919946
+          ],
+          [
+            107.57578881886138,
+            -6.876975071975238
+          ]
+        ],
+        "type": "LineString"
+      }
+    }
+  ]
+}
