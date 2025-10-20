@@ -31,6 +31,8 @@ Contoh struktur data:
   ]
 }
 
+---
+
 ## 🧭 Visualisasi
 Data GeoJSON ini telah diuji menggunakan [geojson.io](https://geojson.io) dan berhasil ditampilkan dengan benar tanpa error.  
 Kamu dapat membuka file `.geojson` ini langsung di situs tersebut untuk melihat garis jalan secara interaktif.
